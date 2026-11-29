@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"In the deepest dungeon lies a COBOL script, and it still runs payroll."*
+> *"I commented out the darkness. It uncommented itself."*
 >
-> — tales whispered in the data center
+> — commit message, author unknown
 <!--QUOTE:END-->
 
 </div>
