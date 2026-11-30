@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"I commented out the darkness. It uncommented itself."*
+> *"At midnight the cron jobs wake, and no one knows who wrote them."*
 >
-> — commit message, author unknown
+> — Hymns of the Scheduler
 <!--QUOTE:END-->
 
 </div>
