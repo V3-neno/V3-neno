@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"At midnight the cron jobs wake, and no one knows who wrote them."*
+> *"I have seen the regex that matches everything. I have not slept since."*
 >
-> — Hymns of the Scheduler
+> — a survivor's journal
 <!--QUOTE:END-->
 
 </div>
