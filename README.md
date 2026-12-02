@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"I have seen the regex that matches everything. I have not slept since."*
+> *"The cache never forgets, and it never forgives."*
 >
-> — a survivor's journal
+> — The Invalidation Elegy
 <!--QUOTE:END-->
 
 </div>
