@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"The cache never forgets, and it never forgives."*
+> *"At midnight the cron jobs wake, and no one knows who wrote them."*
 >
-> — The Invalidation Elegy
+> — Hymns of the Scheduler
 <!--QUOTE:END-->
 
 </div>
