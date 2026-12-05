@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"At midnight the cron jobs wake, and no one knows who wrote them."*
+> *"Beware the function with no tests, for it fears nothing and answers to no one."*
 >
-> — Hymns of the Scheduler
+> — The Book of Unit Rites
 <!--QUOTE:END-->
 
 </div>
