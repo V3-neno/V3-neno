@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"To merge without review is to open the coffin and invite what sleeps within."*
+> *"A memory leak is merely a ghost that refuses to be collected."*
 >
-> — The Pull Request Liturgy
+> — Treatise on the Garbage Collector
 <!--QUOTE:END-->
 
 </div>
