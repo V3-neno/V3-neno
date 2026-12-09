@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"Each semicolon you forget is a candle snuffed in the dark."*
+> *"Beware the function with no tests, for it fears nothing and answers to no one."*
 >
-> — The Compiler's Vigil
+> — The Book of Unit Rites
 <!--QUOTE:END-->
 
 </div>
