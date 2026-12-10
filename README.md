@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"Beware the function with no tests, for it fears nothing and answers to no one."*
+> *"Every bug you bury rises again in production."*
 >
-> — The Book of Unit Rites
+> — The Crypt-Keeper's Proverbs
 <!--QUOTE:END-->
 
 </div>
