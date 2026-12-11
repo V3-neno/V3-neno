@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"Every bug you bury rises again in production."*
+> *"It works on my machine. The machine is haunted."*
 >
-> — The Crypt-Keeper's Proverbs
+> — the console, at 3 a.m.
 <!--QUOTE:END-->
 
 </div>
