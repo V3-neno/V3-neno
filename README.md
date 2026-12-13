@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"Undefined is not a value. It is an omen."*
+> *"A memory leak is merely a ghost that refuses to be collected."*
 >
-> — The JavaScript Grimoire
+> — Treatise on the Garbage Collector
 <!--QUOTE:END-->
 
 </div>
