@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"A memory leak is merely a ghost that refuses to be collected."*
+> *"Each semicolon you forget is a candle snuffed in the dark."*
 >
-> — Treatise on the Garbage Collector
+> — The Compiler's Vigil
 <!--QUOTE:END-->
 
 </div>
