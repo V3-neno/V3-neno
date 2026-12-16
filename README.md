@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"It works on my machine. The machine is haunted."*
+> *"A memory leak is merely a ghost that refuses to be collected."*
 >
-> — the console, at 3 a.m.
+> — Treatise on the Garbage Collector
 <!--QUOTE:END-->
 
 </div>
