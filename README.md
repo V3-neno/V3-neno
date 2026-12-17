@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"A memory leak is merely a ghost that refuses to be collected."*
+> *"There is no cloud. There is only someone else's crypt."*
 >
-> — Treatise on the Garbage Collector
+> — The Heretic Sysadmin
 <!--QUOTE:END-->
 
 </div>
