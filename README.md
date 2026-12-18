@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"There is no cloud. There is only someone else's crypt."*
+> *"Undefined is not a value. It is an omen."*
 >
-> — The Heretic Sysadmin
+> — The JavaScript Grimoire
 <!--QUOTE:END-->
 
 </div>
