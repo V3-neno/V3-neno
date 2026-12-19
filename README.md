@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"Undefined is not a value. It is an omen."*
+> *"At midnight the cron jobs wake, and no one knows who wrote them."*
 >
-> — The JavaScript Grimoire
+> — Hymns of the Scheduler
 <!--QUOTE:END-->
 
 </div>
