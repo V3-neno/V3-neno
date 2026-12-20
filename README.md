@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"At midnight the cron jobs wake, and no one knows who wrote them."*
+> *"Some code is not written. It is summoned."*
 >
-> — Hymns of the Scheduler
+> — The Necronomicon of Legacy Systems
 <!--QUOTE:END-->
 
 </div>
