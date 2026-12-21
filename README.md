@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"Some code is not written. It is summoned."*
+> *"The logs remember what the developers chose to forget."*
 >
-> — The Necronomicon of Legacy Systems
+> — The Archivist of /var/log
 <!--QUOTE:END-->
 
 </div>
