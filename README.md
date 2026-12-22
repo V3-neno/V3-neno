@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"The logs remember what the developers chose to forget."*
+> *"It works on my machine. The machine is haunted."*
 >
-> — The Archivist of /var/log
+> — the console, at 3 a.m.
 <!--QUOTE:END-->
 
 </div>
