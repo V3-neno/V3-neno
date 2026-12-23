@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"It works on my machine. The machine is haunted."*
+> *"Each semicolon you forget is a candle snuffed in the dark."*
 >
-> — the console, at 3 a.m.
+> — The Compiler's Vigil
 <!--QUOTE:END-->
 
 </div>
