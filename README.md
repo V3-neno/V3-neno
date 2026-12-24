@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"Each semicolon you forget is a candle snuffed in the dark."*
+> *"We do not delete the old services. We merely stop speaking their names."*
 >
-> — The Compiler's Vigil
+> — The Rite of Deprecation
 <!--QUOTE:END-->
 
 </div>
