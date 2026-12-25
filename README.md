@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"We do not delete the old services. We merely stop speaking their names."*
+> *"Beware the function with no tests, for it fears nothing and answers to no one."*
 >
-> — The Rite of Deprecation
+> — The Book of Unit Rites
 <!--QUOTE:END-->
 
 </div>
