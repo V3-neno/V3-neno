@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"Beware the function with no tests, for it fears nothing and answers to no one."*
+> *"I did not choose the night shift. The pager chose me."*
 >
-> — The Book of Unit Rites
+> — Confessions of an On-Call Soul
 <!--QUOTE:END-->
 
 </div>
