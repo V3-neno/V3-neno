@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"I did not choose the night shift. The pager chose me."*
+> *"We do not delete the old services. We merely stop speaking their names."*
 >
-> — Confessions of an On-Call Soul
+> — The Rite of Deprecation
 <!--QUOTE:END-->
 
 </div>
