@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"We do not delete the old services. We merely stop speaking their names."*
+> *"Undefined is not a value. It is an omen."*
 >
-> — The Rite of Deprecation
+> — The JavaScript Grimoire
 <!--QUOTE:END-->
 
 </div>
