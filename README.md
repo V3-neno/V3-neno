@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"Undefined is not a value. It is an omen."*
+> *"The cache never forgets, and it never forgives."*
 >
-> — The JavaScript Grimoire
+> — The Invalidation Elegy
 <!--QUOTE:END-->
 
 </div>
