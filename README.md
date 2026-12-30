@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"The cache never forgets, and it never forgives."*
+> *"I did not choose the night shift. The pager chose me."*
 >
-> — The Invalidation Elegy
+> — Confessions of an On-Call Soul
 <!--QUOTE:END-->
 
 </div>
