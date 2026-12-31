@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"I did not choose the night shift. The pager chose me."*
+> *"To merge without review is to open the coffin and invite what sleeps within."*
 >
-> — Confessions of an On-Call Soul
+> — The Pull Request Liturgy
 <!--QUOTE:END-->
 
 </div>
