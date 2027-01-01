@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"To merge without review is to open the coffin and invite what sleeps within."*
+> *"Every bug you bury rises again in production."*
 >
-> — The Pull Request Liturgy
+> — The Crypt-Keeper's Proverbs
 <!--QUOTE:END-->
 
 </div>
