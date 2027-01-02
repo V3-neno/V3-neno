@@ -32,9 +32,9 @@
 ### 🕯️ Whispers from the crypt
 
 <!--QUOTE:START-->
-> *"Every bug you bury rises again in production."*
+> *"Undefined is not a value. It is an omen."*
 >
-> — The Crypt-Keeper's Proverbs
+> — The JavaScript Grimoire
 <!--QUOTE:END-->
 
 </div>
